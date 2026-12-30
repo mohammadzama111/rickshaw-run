@@ -5,7 +5,7 @@ import * as L from './logic.js';
 const ORIENTATION = 'portrait';            // 'portrait' (9:16, phone-first, playable ads) or 'landscape' (16:9)
 const ONE_BUTTON = false;                  // true: the whole game is one action (tap / click / Space / Enter)
 const STRINGS = {
-  en: { title: '2D Starter', goal: 'Replace with your brief goal', start: 'Tap to play', win: 'You win!', loss: 'Game over', again: 'Play again', best: 'Best', score: 'Score' },
+  en: { title: 'Rickshaw Run', goal: 'Sawari (hara) pakdo, traffic (laal) se bacho. 40 sawari = jeet.', start: 'Shuru karo', win: 'Jeet gaye!', loss: 'Game over', again: 'Phir khelo', best: 'Best', score: 'Score' },
   'zh-CN': { title: '2D 空白底盘', goal: '替换为你的游戏玩法目标', start: '点击开始', win: '过关！', loss: '游戏结束', again: '再来一局', best: '最高', score: '得分' },
 };
 const T = STRINGS[navigator.language?.startsWith('zh') ? 'zh-CN' : 'en'];
